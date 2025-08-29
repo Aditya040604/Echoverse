@@ -1,0 +1,22 @@
+[
+  {
+    "id": "d6db3fe9bb504dab867d7ff70f161b2e",
+    "text_input": "Do you want me to also add logging/warnings when the history file is reset (so you know when it got corrupted)? Or keep it silent?",
+    "text_styled": "in a tense, suspenseful, cinematic thriller tone. Use short beats, hints, and sensory details. Text: Do you want me to also add logging/warnings when the history file is reset (so you know when it got corrupted)? Or keep it silent?",
+    "voice": "Default (Google TTS)",
+    "tone": "Neutral",
+    "style": "Suspenseful",
+    "audio_path": "/home/aditya/Desktop/echoverse-version2/data/audio/audio_81347d2f035841569437275ccd2d2592.mp3",
+    "created_at": "2025-08-28T11:29:35.674310"
+  },
+  {
+    "id": "6ae8a9e360c646e7b1ea9437c5e0a2b4",
+    "text_input": "Do you want me to also add logging/warnings when the history file is reset (so you know when it got corrupted)? Or keep it silent?",
+    "text_styled": "Do you want me to also add logging/warnings when the history file is reset (so you know when it got corrupted)? Or keep it silent?",
+    "voice": "Default (Google TTS)",
+    "tone": "Neutral",
+    "style": "Neutral",
+    "audio_path": "/home/aditya/Desktop/echoverse-version2/data/audio/audio_6ec03b25a20a4e4b8ca8abe6e3b294ee.mp3",
+    "created_at": "2025-08-28T11:28:33.466337"
+  }
+]
